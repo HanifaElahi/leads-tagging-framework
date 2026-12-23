@@ -1,5 +1,7 @@
 # Lead classification from sales chats
 
+📊 [Short version on my portfolio](https://hanifaelahi.github.io/#case-lead-tagging)
+
 The sales team had hundreds of chats to get through every day, and no quick way to tell who was serious about buying. I built a rule-based classifier that sorted those chats by buying intent, so agents knew who to call first.
 
 **At a glance**
